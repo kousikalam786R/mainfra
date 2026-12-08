@@ -4,6 +4,7 @@ import FeaturedProducts from "@/components/sections/FeaturedProducts";
 import WhyChooseUs from "@/components/sections/WhyChooseUs";
 import StatsSection from "@/components/sections/StatsSection";
 import IndustriesSection from "@/components/sections/IndustriesSection";
+import PartnersSection from "@/components/sections/PartnersSection";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
 import CTASection from "@/components/sections/CTASection";
 import type { Metadata } from "next";
@@ -26,6 +27,7 @@ export default function HomePage() {
       <StatsSection />
       <WhyChooseUs />
       <IndustriesSection />
+      <PartnersSection />
       <TestimonialsSection />
       <CTASection />
     </>
